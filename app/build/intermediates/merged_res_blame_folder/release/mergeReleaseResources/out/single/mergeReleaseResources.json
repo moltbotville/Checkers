@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.checkers3d.app-release-31:/drawable_ic_launcher.xml.flat",
+        "source": "com.checkers3d.app-main-32:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.checkers3d.app-release-31:/layout_activity_main.xml.flat",
+        "source": "com.checkers3d.app-main-32:/layout/activity_main.xml"
+    }
+]

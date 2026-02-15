@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "/home/molt/.gradle/daemon/8.7/com.checkers3d.app-debug-31:/drawable_ic_launcher.xml.flat",
+        "source": "/home/molt/.gradle/daemon/8.7/com.checkers3d.app-main-33:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.checkers3d.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.checkers3d.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/molt/.gradle/daemon/8.7/com.checkers3d.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "/home/molt/.gradle/daemon/8.7/com.checkers3d.app-main-33:/layout/activity_main.xml"
+    }
+]
